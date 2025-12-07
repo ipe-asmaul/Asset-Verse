@@ -8,6 +8,10 @@ import AddAsset from "../dashboard/AddAsset";
 import AllAssetRequests from "../dashboard/AllAssetRequests";
 import MyEmployee from "../dashboard/MyEmployee";
 import UpgradePlanes from "../dashboard/UpgradePlanes";
+import MyAssets from "../dashboard/MyAssets";
+import RequestAsset from "../dashboard/RequestAsset";
+import MyTeams from "../dashboard/MyTeams";
+import Profile from "../dashboard/Profile";
 
 export const routes = createBrowserRouter([
     {
@@ -33,6 +37,22 @@ export const routes = createBrowserRouter([
         {
             path:'/update-plans',
             Component: UpgradePlanes
+        },
+        {
+            path:'/my-assets',
+            Component: MyAssets
+        },
+        {
+            path:'/request-asset',
+            Component: RequestAsset
+        },
+        {
+            path:'/my-teams',
+            Component: MyTeams
+        },
+        {
+            path:'/profile',
+            Component: Profile
         }
        ]
     },
